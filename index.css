@@ -1,0 +1,31 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    padding: 0;
+    margin: 0;
+    background-color: rgb(103, 11, 165);
+}
+.imagenes img{
+
+width: 200px;
+height: 200px;
+border-radius: 10px;
+
+}
+.imagenes{
+
+    display: flex;
+    justify-content: center;
+    
+    justify-content: space-between;
+    gap: 20px; 
+    margin-top: 40px;
+}
+.navbar{
+    text-align: center;
+    height: 60px;
+    background-color:  rgb(103, 11, 165);
+    color: yellow;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
